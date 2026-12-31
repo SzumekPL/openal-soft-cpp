@@ -1,0 +1,2 @@
+# compile-slot.sh runs under sh: CRLF from a Windows checkout would break it (WSL)
+*.sh text eol=lf
